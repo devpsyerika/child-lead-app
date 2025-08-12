@@ -11,6 +11,10 @@ SwiftUI iPad app to run child leadership perception studies.
 - Select the `ChildLead` scheme and an iPad simulator.
 - Run (Cmd+R).
 
+### Build policy
+
+- This project is built and run from Xcode only. Do not build, run, or archive it via Terminal commands. The researcher will compile and run from Xcode each time.
+
 ### Current features
 
 - Researcher home with navigation:
