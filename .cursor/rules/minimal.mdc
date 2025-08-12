@@ -1,0 +1,16 @@
+---
+description: Minimal project guidelines for the ChildLead iPad app
+alwaysApply: true
+---
+
+- Build and run strictly in Xcode. Do not run or archive via Terminal.
+- Prefer editing existing files; avoid creating new files unless necessary.
+- Make a plan first. Implement in small, incremental edits, with a build after each logical step.
+- Ask for clarification when requirements are ambiguous. Do not assume.
+- Keep the UI simple and readable. Use SwiftUI system components first; avoid external dependencies.
+- Place images in `ios/ChildLead/ChildLead/Assets.xcassets` with clear names (e.g., `story/intro_bg`).
+- For story features, drive UI from data (JSON) where possible to reduce code churn.
+- Keep commits focused and well-titled. Update `README.md` when workflows change.
+
+Reference: Cursor Rules docs — https://docs.cursor.com/en/context/rules
+
